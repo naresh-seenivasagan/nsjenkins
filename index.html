@@ -1,69 +1,210 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Minimal</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MONOLITH — Build Without Limits</title>
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
 
-        body {
-            background: #ffffff;
-            color: #171717;
-            font-family: Arial, sans-serif;
-            min-height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-        }
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-        .container {
-            text-align: center;
-        }
+body {
+    background: #090909;
+    color: #ededed;
+    font-family: 'Inter', sans-serif;
+}
 
-        h1 {
-            font-size: 48px;
-            font-weight: 600;
-            letter-spacing: -2px;
-            margin-bottom: 12px;
-        }
+nav {
+    height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 9%;
+    border-bottom: 1px solid #222;
+}
 
-        p {
-            color: #737373;
-            font-size: 15px;
-        }
+.logo {
+    font-size: 21px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
 
-        .status {
-            margin-top: 30px;
-            font-size: 12px;
-            color: #16a34a;
-        }
+.logo span {
+    color: #a78bfa;
+}
 
-        .dot {
-            display: inline-block;
-            width: 7px;
-            height: 7px;
-            background: #16a34a;
-            border-radius: 50%;
-            margin-right: 7px;
-        }
-    </style>
+nav a {
+    color: #888;
+    text-decoration: none;
+    font-size: 13px;
+    margin-left: 30px;
+}
+
+nav a:hover {
+    color: white;
+}
+
+.hero {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.badge {
+    border: 1px solid #333;
+    padding: 9px 16px;
+    border-radius: 30px;
+    font-size: 12px;
+    color: #aaa;
+    margin-bottom: 35px;
+}
+
+.badge span {
+    color: #a78bfa;
+}
+
+h1 {
+    font-size: clamp(45px, 7vw, 85px);
+    letter-spacing: -5px;
+    line-height: 1.05;
+    font-weight: 700;
+    max-width: 850px;
+}
+
+h1 span {
+    color: #a78bfa;
+}
+
+.description {
+    color: #888;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 470px;
+    margin-top: 25px;
+}
+
+.buttons {
+    display: flex;
+    gap: 14px;
+    margin-top: 35px;
+}
+
+button {
+    padding: 14px 24px;
+    border-radius: 8px;
+    font-size: 13px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.primary {
+    background: #a78bfa;
+    color: #090909;
+    border: none;
+}
+
+.secondary {
+    background: transparent;
+    border: 1px solid #333;
+    color: white;
+}
+
+.primary:hover {
+    background: #bba6ff;
+}
+
+.secondary:hover {
+    background: #171717;
+}
+
+.bottom {
+    border-top: 1px solid #222;
+    padding: 25px 9%;
+    display: flex;
+    justify-content: space-between;
+    color: #666;
+    font-size: 12px;
+}
+
+@media(max-width:600px) {
+    nav {
+        padding: 0 5%;
+    }
+
+    nav a {
+        margin-left: 12px;
+        font-size: 11px;
+    }
+
+    h1 {
+        letter-spacing: -2px;
+    }
+
+    .bottom {
+        padding: 20px;
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+}
+</style>
 </head>
 
 <body>
-    <div class="container">
-        <h1>hello.</h1>
-        <p>Simple things. Powerful possibilities.</p>
 
-        <div class="status">
-            <span class="dot"></span>
-            All systems operational
-        </div>
+<nav>
+    <div class="logo">MONO<span>LITH.</span></div>
+
+    <div>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">GitHub ↗</a>
     </div>
+</nav>
+
+<section class="hero">
+
+    <div class="badge">
+        <span>✳</span> ENGINEERED FOR WHAT'S NEXT
+    </div>
+
+    <h1>
+        Think bigger.<br>
+        Build <span>without limits.</span>
+    </h1>
+
+    <p class="description">
+        A new perspective on technology.
+        Simple by design, powerful by nature.
+        Built for those who think differently.
+    </p>
+
+    <div class="buttons">
+        <button class="primary" onclick="alert('Welcome aboard!')">
+            Get Started →
+        </button>
+
+        <button class="secondary" onclick="window.open('https://github.com','_blank')">
+            Explore GitHub ↗
+        </button>
+    </div>
+
+</section>
+
+<footer class="bottom">
+    <span>© 2026 MONOLITH. All rights reserved.</span>
+    <span>Designed with intention.</span>
+</footer>
+
 </body>
 </html>
